@@ -1,0 +1,43 @@
+<div class="caard">
+  @for(p of Productos; track p.id){
+
+  @if(p.disponibilidad){
+
+  <div class="card">
+
+    <i
+      class="bi"
+      [class.bi-bookmark-heart]="!p.favorito"
+      [class.bi-bookmark-heart-fill]="p.favorito"
+      [class.activo]="p.favorito"
+      (click)="agregarFav(p)">
+    </i>
+
+    <img [src]="p.imagen" class="card-img-top" [alt]="p.nombre">
+
+    <div class="card-body">
+
+      <h4>{{p.nombre}}</h4>
+
+      <h5>${{ p.precio.toLocaleString('es-AR') }}</h5>
+
+      <p>{{p.categoria}}</p>
+
+      <div class="botones">
+        <button class="btn-info">
+          Más info
+        </button>
+
+        <button class="btn-cart" (click)="agregar(p)">
+          Agregar
+        </button>
+      </div>
+
+    </div>
+
+  </div>
+
+  }
+
+  }
+</div>

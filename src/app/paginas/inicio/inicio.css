@@ -1,0 +1,63 @@
+.contenedor {
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    margin-top: 80px;
+    width: 100%;
+    background-color: transparent;
+}
+
+/* Contenedor base de la tarjeta */
+.tarjeta-item {
+    position: relative;     /* Permite posicionar el texto encima de la imagen */
+    border-radius: 30px;
+    height: 280px;          /* Volvemos a tus 280px originales */
+    width: 300px;
+    overflow: hidden;       /* Mantiene los bordes redondeados perfectos */
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12); /* Sombra suave para dar profundidad */
+    transition: transform 0.3s cubic-bezier(0.25, 0.8, 0.25, 1), box-shadow 0.3s ease;
+}
+
+/* Efecto al pasar el mouse (Hover) */
+.tarjeta-item:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 30px rgba(33, 31, 141, 0.2); /* Sombra sutil con tu color de marca */
+    cursor: pointer;
+}
+
+/* Control total de las imágenes */
+.tarjeta-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;      /* La imagen llena el contenedor sin deformarse */
+    display: block;
+}
+
+/* La etiqueta violeta elegante para los textos */
+.etiqueta-texto {
+    position: absolute;
+    bottom: 0;              /* Se pega abajo de la tarjeta */
+    left: 0;
+    width: 100%;
+    padding: 15px 0;
+    text-align: center;
+    
+    /* Tu color violeta original con una transparencia sutil y desenfoque de fondo */
+    background: rgba(33, 31, 141, 0.85);
+    backdrop-filter: blur(4px); /* Efecto premium de vidrio esmerilado */
+    
+    /* Estilos de tipografía */
+    color: #ffffff;
+    font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+    font-size: 1.1rem;
+    font-weight: 600;
+    letter-spacing: 0.5px;
+    
+    /* Animación suave para cuando aparece la tarjeta */
+    animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}

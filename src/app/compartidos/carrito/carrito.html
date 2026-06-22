@@ -1,0 +1,113 @@
+<div id="contenedor-carrito">
+
+    <div id="carrito">
+
+        @if (ProductosEnCarrito.length === 0) {
+        <div class="empty-cart">
+            <p class="empty-cart-message">
+                Aún no se agregaron productos al carrito
+            </p>
+
+            <button class="empty-cart-button" routerLink="/productos">
+                Ver productos
+            </button>
+        </div>
+        }
+
+        @for(p of ProductosEnCarrito; track p.id) {
+
+        @if(p.disponibilidad && ProductosEnCarrito.length>0){
+
+        <!-- PRODUCTO -->
+        <div id="productoAg">
+
+            <img [src]="p.imagen" [alt]="p.nombre">
+
+            <div class="info-producto">
+
+                <!-- NOMBRE Y PRECIO -->
+                <div id="divNp">
+                    <h5>{{p.nombre}}</h5>
+                    <h5>${{ p.precio.toLocaleString('es-AR') }}</h5>
+                </div>
+
+                <!-- CATEGORIA -->
+                <p class="categoria">
+                    {{p.categoria}}
+                </p>
+
+                <!-- DESCRIPCION -->
+                <p class="descripcion">
+                    {{p.descripcion}}
+                </p>
+
+                <!-- STOCK -->
+                <p class="stock">
+                    Stock disponible: {{p.stock}}
+                </p>
+
+                <!-- CONTROLES -->
+                <div id="divTcc">
+
+                    <i class="bi bi-trash delete" (click)="eliminar(p.id)"></i>
+
+                    <div class="quantity-selector">
+
+                        <button class="btn-minus" type="button" (click)="disminuir(p.id)">
+                            −
+                        </button>
+
+                        <p>{{p.cantidad}}</p>
+
+                        <button class="btn-plus" type="button" (click)="aumentar(p.id)">
+                            +
+                        </button>
+
+                    </div>
+
+                    <button type="button" id="boton-comprar">
+                        Comprar
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        }
+
+        }
+
+    </div>
+
+
+    <div id="resumen">
+
+        <h3>Resumen</h3>
+
+        <div class="fila">
+            <span>Productos</span>
+            <span>{{ProductosEnCarrito.length}}</span>
+        </div>
+
+        <div class="fila">
+            <span>Envío</span>
+            <span>Gratis</span>
+        </div>
+
+        <hr>
+
+        <div class="fila total">
+            <span>Total</span>
+
+            <span>${{ sumarTotal() }}</span>
+        </div>
+
+        <button id="finalizar">
+            Finalizar compra
+        </button>
+
+    </div>
+
+</div>

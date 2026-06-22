@@ -1,0 +1,115 @@
+.contacto-container {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 40px;
+    padding: 60px 40px;
+    background: #f5f7fa;
+    flex-wrap: wrap;
+}
+
+.formulario-contacto {
+    flex: 1;
+    min-width: 350px;
+    max-width: 550px;
+    background: white;
+    padding: 35px;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.formulario-contacto h2 {
+    color: #7869a1;
+    margin-bottom: 10px;
+}
+
+.formulario-contacto p {
+    color: #666;
+    margin-bottom: 25px;
+}
+
+.campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 18px;
+}
+
+.campo label {
+    margin-bottom: 6px;
+    font-weight: 600;
+    color: #333;
+}
+
+.campo input,
+.campo textarea {
+    border: 1px solid #ddd;
+    border-radius: 12px;
+    padding: 12px;
+    font-size: 15px;
+    outline: none;
+    transition: 0.3s;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    border-color: #7869a1;
+    box-shadow: 0 0 10px rgba(120,105,161,0.2);
+}
+
+.btn-contacto {
+    width: 100%;
+    border: none;
+    border-radius: 12px;
+    padding: 14px;
+    background: #7869a1;
+    color: white;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.btn-contacto:hover {
+    background: #66558d;
+}
+
+.info-contacto {
+    flex: 1;
+    min-width: 350px;
+    max-width: 550px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.mapa {
+    height: 350px;
+    overflow: hidden;
+    border-radius: 20px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    background: white;
+}
+
+.mapa iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.horarios {
+    background: white;
+    border-radius: 20px;
+    padding: 25px;
+    text-align: center;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+}
+
+.horarios h4 {
+    color: #7869a1;
+    margin-bottom: 12px;
+}
+
+.horarios p {
+    color: #555;
+    margin: 0;
+    line-height: 1.7;
+}

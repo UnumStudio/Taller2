@@ -1,0 +1,94 @@
+#navegador{
+    background-color: #464064;
+    padding: 10px 20px;
+}
+
+/* LOGO */
+.imagenLogo{
+    width: 280px;
+    height: 50px;
+    object-fit: contain;
+    cursor: pointer;
+}
+
+/* CONTENEDOR GENERAL */
+.navbar-collapse{
+    display: flex;
+    align-items: center;
+    width: 100%;
+}
+
+/* BUSCADOR */
+#buscador{
+    width: 100%;
+    max-width: 500px;
+}
+
+#buscador input{
+    border-radius: 30px;
+    padding: 10px 20px;
+    border: none;
+}
+
+/* ICONOS DERECHA */
+#iconosDerecha{
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    margin-left: auto;
+}
+
+/* ICONOS */
+#icono,
+#favoritos,
+#carrito,
+.bi{
+    font-size: 30px;
+    color: rgb(143, 143, 143);
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+/* HOVER */
+#icono:hover,
+#favoritos:hover,
+#carrito:hover,
+.bi:hover{
+    color: white;
+    transform: scale(1.1);
+}
+
+/* MENU */
+#menuD .nav-link{
+    padding: 0;
+}
+
+/* SACAR FLECHA */
+.dropdown-toggle::after{
+    display: none;
+}
+
+/* RESPONSIVE */
+@media (max-width: 991px){
+
+    .navbar-collapse{
+        margin-top: 20px;
+    }
+
+    .imagenLogo{
+        width: 180px;
+        height: 40px;
+    }
+
+    #buscador{
+        margin: 20px 0;
+        max-width: 100%;
+    }
+
+    #iconosDerecha{
+        width: 100%;
+        justify-content: center;
+        margin-top: 15px;
+        flex-wrap: wrap;
+    }
+}

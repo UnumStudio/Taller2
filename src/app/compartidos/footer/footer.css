@@ -1,0 +1,173 @@
+#footer {
+    width: 100%;
+    background: linear-gradient(135deg, #2e294e, #464064);
+    padding: 60px 0 30px;
+    margin-top: 60px;
+    color: white;
+    box-shadow: 0 -5px 20px rgba(0,0,0,0.2);
+}
+
+/* CONTENEDOR PRINCIPAL */
+#divP {
+    max-width: 1400px;
+    margin: auto;
+
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+
+    gap: 30px;
+    padding: 0 60px;
+}
+
+/* TARJETAS */
+.footer-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(255,255,255,0.08);
+
+    backdrop-filter: blur(8px);
+
+    border-radius: 20px;
+
+    padding: 25px;
+
+    transition: 0.3s ease;
+}
+
+.footer-card:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 10px 25px rgba(0,0,0,0.25);
+}
+
+/* TITULOS */
+.footer-card h3 {
+    margin-bottom: 20px;
+    font-size: 1.3rem;
+    color: #ffffff;
+}
+
+/* MAPA */
+#divMap {
+    width: 100%;
+    height: 220px;
+
+    overflow: hidden;
+    border-radius: 15px;
+}
+
+#divMap iframe {
+    border-radius: 15px;
+}
+
+/* BOTON */
+#botonN {
+    background: linear-gradient(135deg, #7c6df1, #9989ff);
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 22px;
+
+    border-radius: 30px;
+
+    font-size: 1rem;
+    font-weight: bold;
+
+    margin-bottom: 20px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+#botonN:hover {
+    transform: scale(1.05);
+
+    box-shadow: 0 5px 15px rgba(124,109,241,0.5);
+}
+
+/* LISTAS */
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    margin-bottom: 14px;
+}
+
+/* LINKS */
+li a {
+    color: #dcdcdc;
+    text-decoration: none;
+
+    transition: 0.3s;
+}
+
+li a:hover {
+    color: white;
+    padding-left: 5px;
+}
+
+/* REDES */
+.socials {
+    display: flex;
+    gap: 15px;
+
+    margin-top: 15px;
+}
+
+.socials a {
+    width: 45px;
+    height: 45px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    border-radius: 50%;
+
+    background-color: rgba(255,255,255,0.08);
+
+    color: white;
+
+    font-size: 1.2rem;
+
+    transition: 0.3s;
+}
+
+.socials a:hover {
+    background: #7c6df1;
+    transform: translateY(-3px);
+}
+
+/* TEXTO */
+.footer-text {
+    margin-top: 25px;
+    color: #cfcfcf;
+    line-height: 1.6;
+    font-size: 0.9rem;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+
+    #footer {
+        padding-top: 40px;
+    }
+
+    #divP {
+        padding: 0 20px;
+    }
+
+    .footer-card {
+        text-align: center;
+    }
+
+    .socials {
+        justify-content: center;
+    }
+}

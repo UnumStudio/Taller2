@@ -1,0 +1,54 @@
+@if (ProductosEnFav.length === 0) {
+<div class="empty-cart">
+    <p class="empty-cart-message">
+        Aún no se agregaron productos a favoritos
+    </p>
+
+    <button class="empty-cart-button" routerLink="/productos">
+        Ver productos
+    </button>
+</div>
+}
+
+@for(p of ProductosEnFav; track p.id) {
+
+@if(p.disponibilidad){
+
+<div id="productoAg">
+
+    <img [src]="p.imagen" [alt]="p.nombre">
+
+    <div class="info-producto">
+
+        <div id="divNp">
+            <h5>{{p.nombre}}</h5>
+            <h5>${{p.precio}}</h5>
+        </div>
+
+        <p class="categoria">
+            {{p.categoria}}
+        </p>
+
+        <p class="descripcion">
+            {{p.descripcion}}
+        </p>
+
+        <p class="stock">
+            Stock disponible: {{p.stock}}
+        </p>
+
+        <div id="divTcc">
+
+            <i class="bi bi-trash delete" (click)="eliminar(p.id)"></i>
+
+            <button type="button" id="boton-comprar" (click)="agregarAlCarro(p)">
+                Agregar al carrito
+            </button>
+
+        </div>
+
+    </div>
+
+</div>
+}
+}

@@ -1,0 +1,266 @@
+body {
+    background: #f5f7fa;
+}
+
+/* CONTENEDOR GENERAL */
+#contenedor-carrito {
+    display: flex;
+    gap: 30px;
+    align-items: flex-start;
+    justify-content: center;
+    padding: 40px;
+    flex-wrap: wrap;
+}
+
+/* CARRITO */
+#carrito {
+    width: 65%;
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+}
+
+/* VACIAR */
+#vaciar {
+    display: flex;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 8px;
+    color: crimson;
+    font-weight: 600;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+/* PRODUCTO */
+#productoAg {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+    padding: 20px;
+    border-radius: 15px;
+    background: #fafafa;
+    transition: 0.3s;
+}
+
+#productoAg:hover {
+    background: #f1f3f5;
+}
+
+/* IMAGEN */
+#productoAg img {
+    width: 140px;
+    height: 140px;
+    object-fit: cover;
+    border-radius: 15px;
+}
+
+/* INFO */
+.info-producto {
+    width: 100%;
+}
+
+/* NOMBRE Y PRECIO */
+#divNp {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+#divNp h5 {
+    margin: 0;
+    font-size: 20px;
+}
+
+.categoria {
+    color: gray;
+    margin: 10px 0;
+}
+
+/* CONTROLES */
+#divTcc {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+/* SELECTOR */
+.quantity-selector {
+    display: flex;
+    align-items: center;
+    border: 2px solid #0d6efd;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* INPUT */
+.quantity-selector input {
+    width: 50px;
+    text-align: center;
+    border: none;
+    outline: none;
+    font-size: 18px;
+}
+
+/* BOTONES */
+.quantity-selector button {
+    width: 40px;
+    height: 35px;
+    border: none;
+    background: white;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.quantity-selector button:hover {
+    background: #f2f2f2;
+}
+
+.btn-minus {
+    border-right: 1px solid #ddd;
+}
+
+.btn-plus {
+    border-left: 1px solid #ddd;
+}
+
+/* BOTON COMPRAR */
+#boton-comprar {
+    border: none;
+    background: #0d6efd;
+    color: white;
+    padding: 10px 18px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-weight: 600;
+    transition: 0.3s;
+}
+
+#boton-comprar:hover {
+    background: #0b5ed7;
+}
+
+/* BASURA */
+.bi-trash {
+    font-size: 22px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.delete:hover {
+    color: crimson;
+}
+
+/* RESUMEN */
+#resumen {
+    width: 300px;
+    background: white;
+    border-radius: 18px;
+    padding: 25px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+    position: sticky;
+    top: 30px;
+}
+
+#resumen h3 {
+    margin-bottom: 20px;
+}
+
+/* FILAS */
+.fila {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+}
+
+.total {
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* FINALIZAR */
+#finalizar {
+    width: 100%;
+    border: none;
+    background: #198754;
+    color: white;
+    padding: 12px;
+    border-radius: 12px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.3s;
+    margin-top: 20px;
+}
+
+#finalizar:hover {
+    background: #157347;
+}
+
+/* RESPONSIVE */
+@media(max-width: 1000px) {
+
+    #contenedor-carrito {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #carrito {
+        width: 100%;
+    }
+
+    #resumen {
+        width: 100%;
+        position: static;
+    }
+
+}
+
+.empty-cart {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 1rem;
+    padding: 4rem 1rem;
+    text-align: center;
+}
+
+.empty-cart-message {
+    margin: 0;
+    font-size: 1.1rem;
+    color: #666;
+    font-weight: 500;
+}
+
+.empty-cart-button {
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: 8px;
+    background-color: #000;
+    color: white;
+    font-size: 0.95rem;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.empty-cart-button:hover {
+    opacity: 0.85;
+}
+
+/* Chrome, Safari, Edge, Opera */
+input[type=number]::-webkit-inner-spin-button,
+input[type=number]::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
+
+/* Firefox */
+input[type=number] {
+    -moz-appearance: textfield;
+    appearance: textfield;
+}

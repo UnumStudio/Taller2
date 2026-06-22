@@ -1,0 +1,29 @@
+<section class="reviews-section">
+
+  <h2>Google Reviews</h2>
+
+  <div class="reviews-container">
+
+    @for (review of reviews; track review.id) {
+
+      <div class="review-card">
+
+        <div class="avatar">
+          {{ review.nombre.charAt(0) }}
+        </div>
+
+        <h4>{{ review.nombre }}</h4>
+
+        <div class="stars">
+          ⭐⭐⭐⭐⭐
+        </div>
+
+        <p>{{ review.comentario }}</p>
+
+      </div>
+
+    }
+
+  </div>
+
+</section>
